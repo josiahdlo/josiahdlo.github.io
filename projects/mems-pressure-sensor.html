@@ -145,7 +145,7 @@
 
           <section id="fea">
             <h2>Ansys FEA</h2>
-            <p>I simulated both units together in <strong>Ansys Mechanical</strong> with a 5-body model: the substrate, both diaphragms with their channels, and both tuning forks. A large-deflection static structural step loads the SENSE diaphragm with pressure, then a prestressed modal analysis finds each fork’s frequency. I ran <strong>26 pressure points</strong> from 0 to 2.5 atm and a <strong>temperature sweep</strong> from −55 to 85 °C. The model is version 4.1, which differs from the final design only by release holes in the root block.</p>
+            <p>I simulated both units together in <strong>Ansys Mechanical</strong> with a 5-body model: the substrate, both diaphragms with their channels, and both tuning forks. A large-deflection static structural step loads the SENSE diaphragm with pressure, then a prestressed modal analysis finds each fork’s frequency. I ran <strong>26 pressure points</strong> from 0 to 2.5 atm and a <strong>temperature sweep</strong> from −35 to 85 °C in 10 °C steps. The model is version 4.1, which differs from the final design only by release holes in the root block.</p>
             <figure class="fig">
               <a href="../assets/img/mems/fea-mesh.webp" data-zoom><img src="../assets/img/mems/fea-mesh.webp" width="1299" height="691" alt="Ansys mesh on the model: the substrate with two trenches, and the two diaphragm and tuning-fork units meshed more finely" loading="lazy"></a>
               <figcaption>The Ansys mesh on the 5-body model</figcaption>
@@ -180,7 +180,6 @@
             <ul>
               <li>From −35 to 85 °C, each fork drifts about <strong>−16 ppm/K</strong> (−10.7 Hz/K). That matches the −16.1 ppm/K I estimated by hand from the material’s modulus and expansion coefficients.</li>
               <li>Because both forks drift together, the differential output drifts only <strong>0.093 Hz/K</strong>, about 115× less, or 1.8 Pa/K of apparent pressure.</li>
-              <li>The −45 and −55 °C runs are left out, because they fall below the temperature range of the material data.</li>
             </ul>
             <figure class="fig">
               <a href="../assets/img/mems/fea-temperature.webp" data-zoom><img src="../assets/img/mems/fea-temperature.webp" width="1600" height="900" alt="Chart of frequency change from 22 °C against temperature: SENSE and REF overlap, falling from about +610 Hz at −35 °C to about −670 Hz at 85 °C, while SENSE minus REF stays near zero" loading="lazy"></a>
