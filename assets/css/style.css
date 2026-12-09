@@ -1227,6 +1227,8 @@ p { margin: 0 0 1em; }
 .fig-row .fig { margin: 0; }
 .fig-row img { aspect-ratio: 4 / 3; object-fit: contain; }
 .fig-row--photo img { aspect-ratio: 3 / 4; object-fit: cover; }
+.fig-row--photo .fig__video { aspect-ratio: 3 / 4; object-fit: cover; }
+.fig-row--lead { max-width: 860px; margin: 28px auto; }
 @media (max-width: 560px) { .fig-row { grid-template-columns: 1fr; } }
 
 .callout {
